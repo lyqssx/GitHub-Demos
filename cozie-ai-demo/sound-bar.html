@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Syska smart and Sound bar</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: "Avenir Next", "Century Gothic", system-ui, sans-serif;
+      background: #fdfdfd;
+      color: #fff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-height: 100dvh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px 16px;
+    }
+
+    .preview {
+      display: grid;
+      justify-items: center;
+      width: min(100%, 684px);
+      gap: 20px;
+    }
+
+    .demo-toggle {
+      padding: 9px 15px;
+      border: 1px solid #dedbf1;
+      border-radius: 999px;
+      background: #f1eff9;
+      color: #332c63;
+      font-family: inherit;
+      font-size: .875rem;
+      font-weight: 600;
+      line-height: 1.4;
+      cursor: pointer;
+    }
+
+    .device-grid {
+      display: grid;
+      width: min(100%, 280px);
+      gap: 24px;
+    }
+
+    @media (min-width: 620px) {
+      .device-grid {
+        width: 584px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .horizontal-grid {
+      display: grid;
+      width: min(100%, 330px);
+      gap: 16px 24px;
+    }
+
+    @media (min-width: 716px) {
+      .horizontal-grid {
+        width: 684px;
+        grid-template-columns: repeat(2, 330px);
+      }
+    }
+
+    .horizontal-card {
+      position: relative;
+      isolation: isolate;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      height: 54px;
+      padding-inline: 16px;
+      overflow: hidden;
+      border-radius: 31px;
+      background: #eff5fc;
+      color: #004090;
+      box-shadow: 0 .69px 3.448px #0000002b;
+      font-family: "SF Pro", -apple-system, system-ui, sans-serif;
+      font-weight: 590;
+    }
+
+    .horizontal-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: #d2e2f5;
+      clip-path: polygon(0 0, var(--liquid-progress) 0, var(--liquid-progress) 100%, 0 100%);
+    }
+
+    .horizontal-light { --liquid-progress: 60%; }
+    .horizontal-sound {
+      --liquid-progress: 70%;
+      box-shadow: 0 .681px 3.404px #0000002b;
+    }
+
+    .horizontal-sound::before {
+      background: radial-gradient(ellipse at 48% 50%, #d2e2f5 37%, #e1edf9 100%);
+    }
+
+    .horizontal-device,
+    .horizontal-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .horizontal-device {
+      min-width: 0;
+      width: 131px;
+    }
+
+    .horizontal-device h2 {
+      margin: 0;
+      overflow: hidden;
+      font-size: 16px;
+      font-weight: inherit;
+      line-height: 22px;
+      letter-spacing: .38px;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .horizontal-card img {
+      display: block;
+      flex: none;
+    }
+
+    .horizontal-controls {
+      flex: none;
+      justify-content: flex-end;
+      min-width: 78px;
+    }
+
+    .horizontal-info {
+      display: grid;
+      place-items: center;
+      width: 20px;
+      height: 20.833px;
+      padding: 0;
+      border: 0;
+      border-radius: 50%;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    .horizontal-card output {
+      font-size: 19px;
+      font-weight: inherit;
+      line-height: 24px;
+    }
+
+    .device-card {
+      position: relative;
+      isolation: isolate;
+      container-type: inline-size;
+      width: min(100%, 280px);
+      aspect-ratio: var(--card-ratio, 140 / 174);
+      overflow: hidden;
+      border-radius: 31% / 27%;
+      corner-shape: superellipse(1.2);
+      background: var(--upper-color, #b4bcfb);
+      box-shadow: 0 2px 10px #0003;
+    }
+
+    .device-card {
+      --liquid-level: 40%;
+    }
+
+    .sound-card {
+      --liquid-level: 30%;
+    }
+
+    .device-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: var(--lower-color, #898ada);
+      clip-path: polygon(0 var(--liquid-level), 100% var(--liquid-level), 100% 100%, 0 100%);
+    }
+
+    .liquid-definitions {
+      position: absolute;
+      width: 0;
+      height: 0;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .preview[data-wave-ready] .light-card::before {
+        clip-path: url("#light-liquid");
+      }
+
+      .preview[data-wave-ready] .sound-card::before {
+        clip-path: url("#sound-liquid");
+      }
+
+      .preview[data-wave-ready] .horizontal-light::before {
+        clip-path: url("#horizontal-light-liquid");
+      }
+
+      .preview[data-wave-ready] .horizontal-sound::before {
+        clip-path: url("#horizontal-sound-liquid");
+      }
+    }
+
+    .card-content {
+      display: grid;
+      grid-template-rows: 17.143cqw 28.571cqw 30.714cqw 22.143cqw;
+      justify-items: center;
+      align-items: center;
+      padding-top: 20.714cqw;
+    }
+
+    .card-header {
+      width: 100%;
+      padding-inline: 8.214cqw 6.429cqw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .card-header h2 {
+      margin: 0;
+      font-size: 10.714cqw;
+      font-weight: 600;
+      letter-spacing: .4cqw;
+      line-height: 1;
+    }
+
+    .icon {
+      display: block;
+      fill: none;
+      stroke: currentColor;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .device-icon { width: 14.286cqw; }
+
+    output {
+      font-size: 15.714cqw;
+      font-weight: 600;
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .settings-button, .power-switch {
+      display: grid;
+      place-items: center;
+      padding: 0;
+      border: 0;
+      border-radius: 999px;
+      color: inherit;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    .settings-button {
+      width: 30.714cqw;
+      height: 26.429cqw;
+    }
+
+    .settings-icon { width: 17.143cqw; }
+
+    .power-switch {
+      width: 40cqw;
+      height: 22.143cqw;
+    }
+
+    .switch-track {
+      display: flex;
+      align-items: center;
+      gap: 1.429cqw;
+      width: 35cqw;
+      height: 16.429cqw;
+      padding: 1.429cqw;
+      border-radius: inherit;
+      background: var(--switch-color, #6d6ac5);
+      font: 600 7.5cqw / 1 "Avenir Next", "Century Gothic", system-ui, sans-serif;
+    }
+
+    .switch-track::before {
+      content: "";
+      flex: 0 0 13.571cqw;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: #fff;
+    }
+
+    .power-switch[aria-checked="true"] .switch-track {
+      flex-direction: row-reverse;
+      justify-content: space-between;
+      padding-inline-start: 5cqw;
+      background: #534da9;
+    }
+
+    :focus-visible {
+      outline: 2px solid #24204e;
+      outline-offset: 2px;
+    }
+
+    dialog {
+      width: min(250px, calc(100% - 24px));
+      padding: 18px;
+      border: 0;
+      border-radius: 20px;
+      color: #25214d;
+      background: #f7f6ff;
+      box-shadow: 0 8px 32px #25214d40;
+    }
+
+    dialog::backdrop { background: #25214d70; }
+
+    .dialog-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-weight: 700;
+    }
+
+    .close-settings {
+      width: 28px;
+      height: 28px;
+      border: 0;
+      border-radius: 50%;
+      color: inherit;
+      background: #e9e7ff;
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      margin: 12px 0 0;
+      accent-color: #625bb9;
+    }
+
+    .sound-card {
+      --card-ratio: 139 / 175;
+      --upper-color: #86aca1;
+      --lower-color: #7987aa;
+      --switch-color: #6b6cc5;
+      box-shadow: 0 1px 8px #0002;
+    }
+
+    .sound-card::before {
+      background: radial-gradient(ellipse at 50% 58%, #7987aa 37%, #8390ae 100%);
+    }
+
+    .sound-card .card-header {
+      padding-inline: 12.23cqw 14.388cqw;
+    }
+
+    .sound-card .device-icon {
+      width: 11.511cqw;
+    }
+  </style>
+</head>
+<body>
+  <svg class="liquid-definitions" aria-hidden="true" focusable="false">
+    <defs>
+      <clipPath id="light-liquid" clipPathUnits="objectBoundingBox"><path/></clipPath>
+      <clipPath id="sound-liquid" clipPathUnits="objectBoundingBox"><path/></clipPath>
+      <clipPath id="horizontal-light-liquid" clipPathUnits="objectBoundingBox"><path transform="matrix(0 1 -1 0 1 0)"/></clipPath>
+      <clipPath id="horizontal-sound-liquid" clipPathUnits="objectBoundingBox"><path transform="matrix(0 1 -1 0 1 0)"/></clipPath>
+    </defs>
+  </svg>
+
+  <div class="preview">
+    <main class="device-grid" aria-label="Device controls">
+      <section class="device-card light-card" aria-labelledby="light-name">
+        <div class="card-content">
+          <header class="card-header">
+            <h2 id="light-name">Syska smart</h2>
+            <svg class="icon device-icon" viewBox="0 0 24 24" stroke-width="1.9" aria-hidden="true">
+              <path d="M9.5 18v-1.3c0-.7-.4-1.3-.9-1.8a5.4 5.4 0 1 1 6.8 0c-.5.5-.9 1.1-.9 1.8V18m-5 0h5v1.4a2.5 2.5 0 0 1-5 0zM12 2v1.4M4.9 4.9l1 1m13.2-1-1 1M2 12h1.4m17.2 0H22"/>
+            </svg>
+          </header>
+          <output for="brightness" aria-label="Brightness">60%</output>
+          <button class="settings-button" type="button" aria-label="Brightness settings" aria-haspopup="dialog" aria-controls="light-settings">
+            <svg class="icon settings-icon" viewBox="0 0 24 25" stroke-width="1.9" aria-hidden="true">
+              <path d="m9.5 1.4-.7 3.2a8 8 0 0 0-2 1.2l-3.1-1-2.2 3.8 2.4 2.2a8 8 0 0 0 0 2.5l-2.4 2.2 2.2 3.8 3.1-1a8 8 0 0 0 2 1.2l.7 3.2h5l.7-3.2a8 8 0 0 0 2-1.2l3.1 1 2.2-3.8-2.4-2.2a8 8 0 0 0 0-2.5l2.4-2.2-2.2-3.8-3.1 1a8 8 0 0 0-2-1.2l-.7-3.2z" transform="translate(0 .45)"/>
+              <circle cx="12" cy="12.5" r="3.5"/>
+            </svg>
+          </button>
+          <button class="power-switch" type="button" role="switch" aria-label="Syska smart power" aria-checked="false">
+            <span class="switch-track" aria-hidden="true"><span class="switch-label">OFF</span></span>
+          </button>
+        </div>
+      </section>
+
+      <section class="device-card sound-card" aria-labelledby="sound-name">
+        <div class="card-content">
+          <header class="card-header">
+            <h2 id="sound-name">Sound bar</h2>
+            <svg class="icon device-icon" viewBox="0 0 18 22" stroke-width="2" aria-hidden="true">
+              <rect x="3" y="2" width="12" height="18" rx="2"/>
+              <circle cx="9" cy="13.5" r="3"/>
+              <path d="M9 6.5h.01"/>
+            </svg>
+          </header>
+          <output for="volume" aria-label="Volume">70%</output>
+          <button class="settings-button" type="button" aria-label="Volume settings" aria-haspopup="dialog" aria-controls="sound-settings">
+            <svg class="icon settings-icon" viewBox="0 0 24 25" stroke-width="1.9" aria-hidden="true">
+              <path d="m9.5 1.4-.7 3.2a8 8 0 0 0-2 1.2l-3.1-1-2.2 3.8 2.4 2.2a8 8 0 0 0 0 2.5l-2.4 2.2 2.2 3.8 3.1-1a8 8 0 0 0 2 1.2l.7 3.2h5l.7-3.2a8 8 0 0 0 2-1.2l3.1 1 2.2-3.8-2.4-2.2a8 8 0 0 0 0-2.5l2.4-2.2-2.2-3.8-3.1 1a8 8 0 0 0-2-1.2l-.7-3.2z" transform="translate(0 .45)"/>
+              <circle cx="12" cy="12.5" r="3.5"/>
+            </svg>
+          </button>
+          <button class="power-switch" type="button" role="switch" aria-label="Sound bar power" aria-checked="false">
+            <span class="switch-track" aria-hidden="true"><span class="switch-label">OFF</span></span>
+          </button>
+        </div>
+      </section>
+    </main>
+    <section class="horizontal-grid" aria-label="Horizontal progress comparison">
+      <article class="horizontal-card horizontal-light">
+        <div class="horizontal-device">
+          <img src="assets/liquid-card-horizontal/light.svg" alt="">
+          <h2>Syska smart</h2>
+        </div>
+        <div class="horizontal-controls">
+          <button class="horizontal-info" type="button" aria-label="Brightness settings" aria-haspopup="dialog" aria-controls="light-settings">
+            <img src="assets/liquid-card-horizontal/light-info.svg" alt="">
+          </button>
+          <output for="brightness" aria-label="Brightness">60%</output>
+        </div>
+      </article>
+      <article class="horizontal-card horizontal-sound">
+        <div class="horizontal-device">
+          <img src="assets/liquid-card-horizontal/sound.svg" alt="">
+          <h2>Sound bar</h2>
+        </div>
+        <div class="horizontal-controls">
+          <button class="horizontal-info" type="button" aria-label="Volume settings" aria-haspopup="dialog" aria-controls="sound-settings">
+            <img src="assets/liquid-card-horizontal/sound-info.svg" alt="">
+          </button>
+          <output for="volume" aria-label="Volume">70%</output>
+        </div>
+      </article>
+    </section>
+    <button class="demo-toggle" type="button" hidden>Play demo</button>
+  </div>
+
+  <dialog id="light-settings" aria-labelledby="brightness-title">
+    <div class="dialog-heading">
+      <label id="brightness-title" for="brightness">Brightness</label>
+      <form method="dialog">
+        <button class="close-settings" aria-label="Close settings">×</button>
+      </form>
+    </div>
+    <input id="brightness" type="range" min="0" max="100" value="60" autofocus aria-valuetext="60%">
+  </dialog>
+
+  <dialog id="sound-settings" aria-labelledby="volume-title">
+    <div class="dialog-heading">
+      <label id="volume-title" for="volume">Volume</label>
+      <form method="dialog">
+        <button class="close-settings" aria-label="Close settings">×</button>
+      </form>
+    </div>
+    <input id="volume" type="range" min="0" max="100" value="70" autofocus aria-valuetext="70%">
+  </dialog>
+
+  <script>
+    const surfaceSegments = 8;
+    const liquidTanks = [
+      {
+        card: ".light-card", bar: ".horizontal-light", clip: "#light-liquid path", barClip: "#horizontal-light-liquid path",
+        period: 9.6, delay: 0, amplitudes: [6.3, 4.5, 1.45], barAmplitudes: [2.8, 1.35, 0.38],
+      },
+      {
+        card: ".sound-card", bar: ".horizontal-sound", clip: "#sound-liquid path", barClip: "#horizontal-sound-liquid path",
+        period: 10.8, delay: 800, amplitudes: [5.8, 4.1, 1.3], barAmplitudes: [2.55, 1.2, 0.32],
+      },
+    ];
+
+    function drawLiquidSurface(progress, phase, amplitudes) {
+      // Cosine modes keep the average height at the current progress and meet the walls smoothly.
+      const modes = [
+        { angle: Math.PI, displacement: amplitudes[0] * Math.sin(phase) },
+        { angle: 2 * Math.PI, displacement: amplitudes[1] * Math.cos(phase + 0.24) },
+        { angle: 3 * Math.PI, displacement: amplitudes[2] * Math.sin(2 * phase - 0.55) },
+      ];
+      const level = 1 - progress / 100;
+      const scale = Math.min(1, progress / 14, (100 - progress) / 14) / 100;
+      const points = [];
+      for (let index = 0; index <= surfaceSegments; index++) {
+        const x = index / surfaceSegments;
+        let height = level;
+        let slope = 0;
+        for (const mode of modes) {
+          const angle = mode.angle * x;
+          const displacement = scale * mode.displacement;
+          height += displacement * Math.cos(angle);
+          slope -= mode.angle * displacement * Math.sin(angle);
+        }
+        points.push({ x, height, slope });
+      }
+
+      const point = (x, y) => `${x.toFixed(4)} ${y.toFixed(4)}`;
+      const first = points[0];
+      const shape = [`M ${point(first.x, first.height)}`];
+      const handle = 1 / (3 * surfaceSegments);
+      for (let index = 1; index < points.length; index++) {
+        const left = points[index - 1];
+        const right = points[index];
+        shape.push(`C ${point(left.x + handle, left.height + left.slope * handle)}
+          ${point(right.x - handle, right.height - right.slope * handle)}
+          ${point(right.x, right.height)}`);
+      }
+      shape.push("L 1 1 H 0 Z");
+      return shape.join(" ");
+    }
+
+    const preview = document.querySelector(".preview");
+    const demoToggle = preview.querySelector(".demo-toggle");
+    const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+    const demoStages = [
+      { target: 0, duration: 650 },
+      { target: 10, duration: 1200 },
+      { target: 10, duration: 5000 },
+      { target: 50, duration: 3000 },
+      { target: 50, duration: 5000 },
+      { target: 100, duration: 3600 },
+      { target: 100, duration: 1100 },
+      { target: 0, duration: 3000 },
+    ];
+    const demoDuration = demoStages.reduce((duration, stage) => duration + stage.duration, 0);
+    let demoPlaying = false;
+    let elapsed = 0;
+    let startTime = null;
+    let frameId = null;
+
+    const smooth = value => value * value * (3 - 2 * value);
+
+    function demoProgress(time) {
+      let previous = 0;
+      for (const { target, duration } of demoStages) {
+        if (time <= duration) return previous + (target - previous) * smooth(time / duration);
+        time -= duration;
+        previous = target;
+      }
+      return previous;
+    }
+
+    function queueFrame() {
+      if (frameId === null && (demoPlaying || !reducedMotion.matches)) {
+        frameId = requestAnimationFrame(drawFrame);
+      }
+    }
+
+    function drawFrame(time) {
+      frameId = null;
+      if (demoPlaying) {
+        startTime ??= time - elapsed;
+        elapsed = (time - startTime) % demoDuration;
+        const progress = demoProgress(elapsed);
+        for (const card of cards) card.showDemoProgress(progress);
+      }
+
+      if (!reducedMotion.matches) {
+        for (const card of cards) card.drawWave(time);
+        if (!preview.hasAttribute("data-wave-ready")) preview.setAttribute("data-wave-ready", "");
+      }
+      queueFrame();
+    }
+
+    function setDemoPlaying(playing) {
+      demoPlaying = playing;
+      startTime = null;
+      demoToggle.textContent = playing ? "Pause demo" : "Play demo";
+      for (const card of cards) card.setDemoStatus(playing);
+      if (playing) {
+        const progress = demoProgress(elapsed);
+        for (const card of cards) card.showDemoProgress(progress);
+      }
+      queueFrame();
+    }
+
+    const cards = liquidTanks.map(tank => {
+      const card = preview.querySelector(tank.card);
+      const bar = preview.querySelector(tank.bar);
+      const clip = document.querySelector(tank.clip);
+      const barClip = document.querySelector(tank.barClip);
+      const powerSwitch = card.querySelector(".power-switch");
+      const powerLabel = card.querySelector(".switch-label");
+      const settingsButton = card.querySelector(".settings-button");
+      const settings = document.getElementById(settingsButton.getAttribute("aria-controls"));
+      const level = settings.querySelector("input");
+      const outputs = [card.querySelector("output"), bar.querySelector("output")];
+      let progress = level.valueAsNumber;
+      let transition = null;
+
+      function showProgress(next) {
+        const rounded = Math.round(next);
+        const value = `${rounded}%`;
+        if (outputs[0].value === value) return;
+        for (const output of outputs) output.value = value;
+        if (level.valueAsNumber !== rounded) level.valueAsNumber = rounded;
+        level.setAttribute("aria-valuetext", value);
+        card.style.setProperty("--liquid-level", `${100 - rounded}%`);
+        bar.style.setProperty("--liquid-progress", value);
+      }
+
+      powerSwitch.addEventListener("click", () => {
+        const isOn = powerSwitch.getAttribute("aria-checked") === "false";
+        powerSwitch.setAttribute("aria-checked", String(isOn));
+        powerLabel.textContent = isOn ? "ON" : "OFF";
+      });
+
+      function openSettings() {
+        if (demoPlaying) setDemoPlaying(false);
+        settings.showModal();
+      }
+
+      settingsButton.addEventListener("click", openSettings);
+      bar.querySelector(".horizontal-info").addEventListener("click", openSettings);
+
+      level.addEventListener("input", () => {
+        elapsed = 0;
+        const target = level.valueAsNumber;
+        showProgress(target);
+        if (reducedMotion.matches) {
+          transition = null;
+          progress = target;
+        } else {
+          transition = { from: progress, target, start: performance.now() };
+        }
+      });
+
+      return {
+        setDemoStatus(playing) {
+          for (const output of outputs) {
+            if (playing) output.setAttribute("aria-live", "off");
+            else output.removeAttribute("aria-live");
+          }
+        },
+        showDemoProgress(next) {
+          transition = null;
+          progress = next;
+          showProgress(progress);
+        },
+        drawWave(time) {
+          if (transition) {
+            const fraction = Math.min(1, Math.max(0, (time - transition.start) / 560));
+            progress = transition.from + (transition.target - transition.from) * smooth(fraction);
+            if (fraction === 1) transition = null;
+          }
+          const phase = 2 * Math.PI * ((time + tank.delay) / 1000 % tank.period) / tank.period;
+          const surface = drawLiquidSurface(progress, phase, tank.amplitudes);
+          const barSurface = drawLiquidSurface(progress, phase, tank.barAmplitudes);
+          if (clip.getAttribute("d") !== surface) clip.setAttribute("d", surface);
+          if (barClip.getAttribute("d") !== barSurface) {
+            barClip.setAttribute("d", barSurface);
+          }
+        },
+      };
+    });
+
+    demoToggle.hidden = false;
+    demoToggle.addEventListener("click", () => setDemoPlaying(!demoPlaying));
+    reducedMotion.addEventListener("change", () => {
+      if (reducedMotion.matches && demoPlaying) setDemoPlaying(false);
+      queueFrame();
+    });
+    if (!reducedMotion.matches) setDemoPlaying(true);
+  </script>
+</body>
+</html>
