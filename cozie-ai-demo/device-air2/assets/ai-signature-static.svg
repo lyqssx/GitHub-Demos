@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="2 2 21.5 21.5" width="24" height="24">
+<!-- Figma 304:24652. The source masks use a vertically flipped coordinate system. -->
+<style>.m2{opacity:0}</style>
+<defs>
+<mask id="stars" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+<g fill="white" stroke="white" stroke-linejoin="round">
+<g transform="translate(7.036 6.977)"><g class="move m0"><g class="size s0"><path transform="translate(-4.515 -4.515)" d="M4.515 0.315L4.83822 1.74994C5.11242 2.96709 6.06288 3.91759 7.28004 4.19176L8.715 4.515L7.28004 4.83824C6.06288 5.11241 5.11242 6.06288 4.83822 7.28004L4.515 8.715L4.19178 7.28004C3.91758 6.06288 2.96712 5.11241 1.74996 4.83824L0.315 4.515L1.74996 4.19176C2.96706 3.91759 3.91758 2.96709 4.19178 1.74995L4.515 0.315Z" stroke-width="0.63"/></g></g></g>
+<g transform="translate(15 15)"><g class="move m1"><g class="size s1"><path transform="translate(-8.2775 -8.2775)" d="M8.2775 0.5775L8.87007 3.20823C9.37277 5.43966 11.1153 7.18224 13.3467 7.6849L15.9775 8.2775L13.3467 8.8701C11.1153 9.37276 9.37277 11.1153 8.87007 13.3467L8.2775 15.9775L7.68493 13.3467C7.18223 11.1153 5.43972 9.37276 3.20826 8.8701L0.5775 8.2775L3.20826 7.6849C5.43961 7.18224 7.18223 5.43966 7.68493 3.20824L8.2775 0.5775Z" stroke-width="1.155"/></g></g></g>
+<g transform="translate(15 15)"><g class="move m2"><g class="size s2"><path transform="translate(-7 -7)" d="M7 0L7.5387 2.39157C7.9957 4.42015 9.5798 6.00431 11.6084 6.46127L14 7L11.6084 7.53873C9.5798 7.99569 7.9957 9.5798 7.5387 11.6084L7 14L6.4613 11.6084C6.0043 9.5798 4.4202 7.99569 2.3916 7.53873L0 7L2.3916 6.46127C4.4201 6.00431 6.0043 4.42015 6.4613 2.39158L7 0Z" stroke-width="1.05"/></g></g></g>
+</g></mask>
+<radialGradient id="flow" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="matrix(-36.42 -3.19 3.92 -44.69 10.395 30.85)">
+<stop offset="0.00000" stop-color="#ffc892"/>
+<stop offset="0.04167" stop-color="#ffc892"/>
+<stop offset="0.08333" stop-color="#ffc892"/>
+<stop offset="0.12500" stop-color="#ffc892"/>
+<stop offset="0.16667" stop-color="#ffc892"/>
+<stop offset="0.20833" stop-color="#ff927f"/>
+<stop offset="0.25000" stop-color="#ff927f"/>
+<stop offset="0.29167" stop-color="#ff927f"/>
+<stop offset="0.33333" stop-color="#f8618d"/>
+<stop offset="0.37500" stop-color="#f8618d"/>
+<stop offset="0.41667" stop-color="#f8618d"/>
+<stop offset="0.45833" stop-color="#be477f"/>
+<stop offset="0.50000" stop-color="#be477f"/>
+<stop offset="0.54167" stop-color="#be477f"/>
+<stop offset="0.58333" stop-color="#843c91"/>
+<stop offset="0.62500" stop-color="#843c91"/>
+<stop offset="0.66667" stop-color="#843c91"/>
+<stop offset="0.70833" stop-color="#552c95"/>
+<stop offset="0.75000" stop-color="#552c95"/>
+<stop offset="0.79167" stop-color="#552c95"/>
+<stop offset="0.83333" stop-color="#8c448f"/>
+<stop offset="0.87500" stop-color="#8c448f"/>
+<stop offset="0.91667" stop-color="#8c448f"/>
+<stop offset="0.95833" stop-color="#de598e"/>
+<stop offset="1.00000" stop-color="#de598e"/>
+</radialGradient></defs>
+<rect width="24" height="24" fill="url(#flow)" mask="url(#stars)"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="200" height="113.089" viewBox="0 0 200 113.089" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#230;&#159;&#148;&#229;&#133;&#137;&#229;&#156;&#136;" filter="url(#filter0_f_0_40)">
+<path d="M32 56.5444C32 48.6058 38.0339 41.9676 45.9365 41.2122L141.123 32.1136C155.534 30.736 168 42.0675 168 56.5444C168 71.0213 155.534 82.3528 141.123 80.9752L45.9365 71.8765C38.0339 71.1212 32 64.483 32 56.5444Z" fill="url(#paint0_radial_0_40)"/>
+</g>
+<defs>
+<filter id="filter0_f_0_40" x="0" y="7.15256e-07" width="200" height="113.089" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="16" result="effect1_foregroundBlur_0_40"/>
+</filter>
+<radialGradient id="paint0_radial_0_40" cx="0" cy="0" r="1" gradientTransform="matrix(127.57 -41.5 -3.14016 94.2882 40.4297 83.5444)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFB863" stop-opacity="0.52"/>
+<stop offset="0.36" stop-color="#FFBBC7" stop-opacity="0.45"/>
+<stop offset="0.67" stop-color="#C8BCFF" stop-opacity="0.32"/>
+<stop offset="1" stop-color="#91BEFF" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>

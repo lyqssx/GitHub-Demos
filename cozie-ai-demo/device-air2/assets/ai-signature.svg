@@ -1,6 +1,59 @@
-<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g id="Union">
-<path d="M4.2793 7.44141C4.54004 7.44151 4.76574 7.62261 4.82324 7.87695L5.11035 9.14844C5.30589 10.0165 5.98356 10.6942 6.85156 10.8896L8.12305 11.1768C8.37739 11.2343 8.55849 11.46 8.55859 11.7207C8.55859 11.9816 8.37752 12.2081 8.12305 12.2656L6.85156 12.5518C5.98366 12.7472 5.30599 13.4251 5.11035 14.293L4.82324 15.5645C4.7659 15.819 4.54019 15.9999 4.2793 16C4.0183 16 3.79173 15.8191 3.73438 15.5645L3.44824 14.293C3.25265 13.4251 2.57488 12.7473 1.70703 12.5518L0.435547 12.2656C0.180939 12.2082 0 11.9817 0 11.7207C0.000104983 11.4598 0.18102 11.2341 0.435547 11.1768L1.70703 10.8896C2.5749 10.694 3.25273 10.0163 3.44824 9.14844L3.73438 7.87695C3.79186 7.62247 4.01842 7.44141 4.2793 7.44141Z" fill="white"/>
-<path d="M10.2324 0C10.4934 0 10.72 0.180939 10.7773 0.435547L11.1777 2.21484C11.4704 3.51421 12.4858 4.52957 13.7852 4.82227L15.5645 5.22266C15.8191 5.28001 16 5.50658 16 5.76758C15.9999 6.0285 15.819 6.25416 15.5645 6.31152L13.7852 6.71289C12.4859 7.00556 11.4705 8.02008 11.1777 9.31934L10.7773 11.0996C10.7199 11.3542 10.4934 11.5352 10.2324 11.5352C9.9716 11.5351 9.74596 11.3541 9.68848 11.0996L9.28711 9.31934C8.99437 8.02019 7.97981 7.00563 6.68066 6.71289L4.90039 6.31152C4.64598 6.25407 4.46491 6.02842 4.46484 5.76758C4.46484 5.50663 4.64585 5.28006 4.90039 5.22266L6.68066 4.82227C7.97992 4.52951 8.99444 3.51414 9.28711 2.21484L9.68848 0.435547C9.74586 0.181 9.97151 6.30351e-05 10.2324 0Z" fill="white"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="2 2 21.5 21.5" width="24" height="24">
+<!-- Figma 304:24652. The source masks use a vertically flipped coordinate system. -->
+<style>
+@keyframes move0{0%{transform:translate(0px,0px)}5%{transform:translate(-0.028px,-0.062px)}10%{transform:translate(-0.119px,-0.269px)}15%{transform:translate(-0.28px,-0.662px)}20%{transform:translate(-0.515px,-1.325px)}25%{transform:translate(-0.776px,-2.337px)}30%{transform:translate(-0.902px,-3.717px)}35%{transform:translate(-0.62px,-5.263px)}40%{transform:translate(0.14px,-6.568px)}45%{transform:translate(1.089px,-7.444px)}50%{transform:translate(1.985px,-7.989px)}55%{transform:translate(2.748px,-8.33px)}60%{transform:translate(3.372px,-8.548px)}65%{transform:translate(3.871px,-8.69px)}70%{transform:translate(4.269px,-8.784px)}75%{transform:translate(4.574px,-8.845px)}80%{transform:translate(4.805px,-8.884px)}85%{transform:translate(4.974px,-8.909px)}90%{transform:translate(5.085px,-8.923px)}95%{transform:translate(5.148px,-8.93px)}100%{transform:translate(5.164px,-8.932px)}}
+@keyframes move1{0%{transform:translate(0px,0px)}5%{transform:translate(-0.006px,-0.062px)}10%{transform:translate(-0.031px,-0.266px)}15%{transform:translate(-0.087px,-0.639px)}20%{transform:translate(-0.207px,-1.221px)}25%{transform:translate(-0.447px,-2.032px)}30%{transform:translate(-0.882px,-3.04px)}35%{transform:translate(-1.566px,-4.137px)}40%{transform:translate(-2.458px,-5.158px)}45%{transform:translate(-3.432px,-5.989px)}50%{transform:translate(-4.364px,-6.609px)}55%{transform:translate(-5.187px,-7.053px)}60%{transform:translate(-5.882px,-7.368px)}65%{transform:translate(-6.452px,-7.589px)}70%{transform:translate(-6.91px,-7.745px)}75%{transform:translate(-7.267px,-7.853px)}80%{transform:translate(-7.541px,-7.927px)}85%{transform:translate(-7.739px,-7.975px)}90%{transform:translate(-7.869px,-8.004px)}95%{transform:translate(-7.942px,-8.019px)}100%{transform:translate(-7.964px,-8.023px)}}
+@keyframes move2{0%{transform:translate(-10.901px,8.452px)}5%{transform:translate(-10.826px,8.451px)}10%{transform:translate(-10.54px,8.443px)}15%{transform:translate(-10.007px,8.416px)}20%{transform:translate(-9.161px,8.348px)}25%{transform:translate(-7.935px,8.199px)}30%{transform:translate(-6.335px,7.906px)}35%{transform:translate(-4.512px,7.399px)}40%{transform:translate(-2.756px,6.646px)}45%{transform:translate(-1.336px,5.68px)}50%{transform:translate(-0.383px,4.597px)}55%{transform:translate(0.125px,3.54px)}60%{transform:translate(0.321px,2.621px)}65%{transform:translate(0.348px,1.876px)}70%{transform:translate(0.297px,1.291px)}75%{transform:translate(0.221px,0.841px)}80%{transform:translate(0.147px,0.514px)}85%{transform:translate(0.084px,0.278px)}90%{transform:translate(0.037px,0.119px)}95%{transform:translate(0.009px,0.029px)}100%{transform:translate(0px,0px)}}
+@keyframes shrink{to{transform:scale(0)}}
+@keyframes pass{to{transform:scale(.545455)}}
+@keyframes grow{from{transform:scale(0)}to{transform:scale(1.1)}}
+@keyframes leave{0%{opacity:1}75.964%,100%{opacity:0}}
+@keyframes enter{0%,25.019%{opacity:0}100%{opacity:1}}
+@keyframes flow{0%,94.21%,100%{stop-color:#ffc892}14%{stop-color:#de598e}41.7%{stop-color:#552c95}72.3%{stop-color:#f8618d}}
+@media (prefers-reduced-motion:no-preference) {
+.m0{animation:move0 2s linear infinite,leave 2s ease-in-out infinite}
+.m1{animation:move1 2s linear infinite}
+.m2{animation:move2 2s linear infinite,enter 2s ease-in-out infinite}
+.s0{animation:shrink 2s cubic-bezier(.5,0,.263,1) infinite}
+.s1{animation:pass 2s cubic-bezier(.5,0,.257,1) infinite}
+.s2{animation:grow 2s cubic-bezier(.5,0,.284,1) infinite}
+stop{animation:flow 2s cubic-bezier(.5,0,.5,1) infinite}
+}
+.m2{opacity:0}
+</style>
+<defs>
+<mask id="stars" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+<g fill="white" stroke="white" stroke-linejoin="round">
+<g transform="translate(7.036 6.977)"><g class="move m0"><g class="size s0"><path transform="translate(-4.515 -4.515)" d="M4.515 0.315L4.83822 1.74994C5.11242 2.96709 6.06288 3.91759 7.28004 4.19176L8.715 4.515L7.28004 4.83824C6.06288 5.11241 5.11242 6.06288 4.83822 7.28004L4.515 8.715L4.19178 7.28004C3.91758 6.06288 2.96712 5.11241 1.74996 4.83824L0.315 4.515L1.74996 4.19176C2.96706 3.91759 3.91758 2.96709 4.19178 1.74995L4.515 0.315Z" stroke-width="0.63"/></g></g></g>
+<g transform="translate(15 15)"><g class="move m1"><g class="size s1"><path transform="translate(-8.2775 -8.2775)" d="M8.2775 0.5775L8.87007 3.20823C9.37277 5.43966 11.1153 7.18224 13.3467 7.6849L15.9775 8.2775L13.3467 8.8701C11.1153 9.37276 9.37277 11.1153 8.87007 13.3467L8.2775 15.9775L7.68493 13.3467C7.18223 11.1153 5.43972 9.37276 3.20826 8.8701L0.5775 8.2775L3.20826 7.6849C5.43961 7.18224 7.18223 5.43966 7.68493 3.20824L8.2775 0.5775Z" stroke-width="1.155"/></g></g></g>
+<g transform="translate(15 15)"><g class="move m2"><g class="size s2"><path transform="translate(-7 -7)" d="M7 0L7.5387 2.39157C7.9957 4.42015 9.5798 6.00431 11.6084 6.46127L14 7L11.6084 7.53873C9.5798 7.99569 7.9957 9.5798 7.5387 11.6084L7 14L6.4613 11.6084C6.0043 9.5798 4.4202 7.99569 2.3916 7.53873L0 7L2.3916 6.46127C4.4201 6.00431 6.0043 4.42015 6.4613 2.39158L7 0Z" stroke-width="1.05"/></g></g></g>
+</g></mask>
+<radialGradient id="flow" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="matrix(-36.42 -3.19 3.92 -44.69 10.395 30.85)">
+<stop offset="0.00000" stop-color="#ffc892" style="animation-delay:-2.00000s"/>
+<stop offset="0.04167" stop-color="#ffc892" style="animation-delay:-1.92833s"/>
+<stop offset="0.08333" stop-color="#ffc892" style="animation-delay:-1.85667s"/>
+<stop offset="0.12500" stop-color="#ffc892" style="animation-delay:-1.78500s"/>
+<stop offset="0.16667" stop-color="#ffc892" style="animation-delay:-1.71333s"/>
+<stop offset="0.20833" stop-color="#ff927f" style="animation-delay:-1.64167s"/>
+<stop offset="0.25000" stop-color="#ff927f" style="animation-delay:-1.57000s"/>
+<stop offset="0.29167" stop-color="#ff927f" style="animation-delay:-1.49833s"/>
+<stop offset="0.33333" stop-color="#f8618d" style="animation-delay:-1.42667s"/>
+<stop offset="0.37500" stop-color="#f8618d" style="animation-delay:-1.35500s"/>
+<stop offset="0.41667" stop-color="#f8618d" style="animation-delay:-1.28333s"/>
+<stop offset="0.45833" stop-color="#be477f" style="animation-delay:-1.21167s"/>
+<stop offset="0.50000" stop-color="#be477f" style="animation-delay:-1.14000s"/>
+<stop offset="0.54167" stop-color="#be477f" style="animation-delay:-1.06833s"/>
+<stop offset="0.58333" stop-color="#843c91" style="animation-delay:-0.99667s"/>
+<stop offset="0.62500" stop-color="#843c91" style="animation-delay:-0.92500s"/>
+<stop offset="0.66667" stop-color="#843c91" style="animation-delay:-0.85333s"/>
+<stop offset="0.70833" stop-color="#552c95" style="animation-delay:-0.78167s"/>
+<stop offset="0.75000" stop-color="#552c95" style="animation-delay:-0.71000s"/>
+<stop offset="0.79167" stop-color="#552c95" style="animation-delay:-0.63833s"/>
+<stop offset="0.83333" stop-color="#8c448f" style="animation-delay:-0.56667s"/>
+<stop offset="0.87500" stop-color="#8c448f" style="animation-delay:-0.49500s"/>
+<stop offset="0.91667" stop-color="#8c448f" style="animation-delay:-0.42333s"/>
+<stop offset="0.95833" stop-color="#de598e" style="animation-delay:-0.35167s"/>
+<stop offset="1.00000" stop-color="#de598e" style="animation-delay:-0.28000s"/>
+</radialGradient></defs>
+<rect width="24" height="24" fill="url(#flow)" mask="url(#stars)"/>
 </svg>
