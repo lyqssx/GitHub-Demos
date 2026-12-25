@@ -6,6 +6,5 @@
   "display": "standalone",
   "display_override": ["standalone", "fullscreen"],
   "background_color": "#f9f7f5",
-  "theme_color": "#f9f7f5",
   "orientation": "portrait"
 }
