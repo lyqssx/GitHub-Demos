@@ -1,0 +1,24 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Schedule / Others 2">
+<g clip-path="url(#clip0_0_39)">
+<rect width="48" height="48" rx="24" fill="#2C2145"/>
+<g id="Ellipse 6272" opacity="0.4" filter="url(#filter0_f_0_39)">
+<ellipse cx="13.4997" cy="13.9999" rx="27.5" ry="22" transform="rotate(31.4793 13.4997 13.9999)" fill="#2C2145"/>
+</g>
+<g id="Icon / Timer">
+<path id="Subtract" d="M24 16C28.9706 16 33 20.0294 33 25C33 29.9706 28.9706 34 24 34C19.0294 34 15 29.9706 15 25C15 20.0294 19.0294 16 24 16ZM24 19.75C23.5858 19.75 23.25 20.0858 23.25 20.5V24.5645L20.1279 26.3486C19.7683 26.5541 19.6432 27.0124 19.8486 27.3721C20.0541 27.7317 20.5124 27.8568 20.8721 27.6514L24.3721 25.6514C24.6058 25.5178 24.75 25.2691 24.75 25V20.5C24.75 20.0858 24.4142 19.75 24 19.75Z" fill="#9871D5"/>
+<path id="Ellipse 6230" d="M18 15.7789C16.7153 16.6166 15.6165 17.7154 14.7789 19.0001M30 15.7789C31.2847 16.6166 32.3835 17.7154 33.2211 19.0001" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#9871D5"/>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_39" x="-27.2556" y="-24.2625" width="81.5108" height="76.5249" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="7.31707" result="effect1_foregroundBlur_0_39"/>
+</filter>
+<clipPath id="clip0_0_39">
+<rect width="48" height="48" rx="24" fill="white"/>
+</clipPath>
+</defs>
+</svg>

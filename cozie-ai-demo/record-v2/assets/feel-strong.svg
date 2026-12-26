@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="46" height="42" viewBox="0 0 46 42">
+  <defs>
+    <path id="blob" d="M46 23C46 35.7025 35.7025 42 23 42C10.2975 42 0 35.7025 0 23C0 10.2975 10.2975 0 23 0C35.7025 0 46 10.2975 46 23Z"/>
+    <radialGradient id="base" cx=".55" cy=".52" r=".56">
+      <stop stop-color="#f57697"/>
+      <stop offset=".5" stop-color="#f9a4b6"/>
+      <stop offset=".85" stop-color="#ffe0e7"/>
+      <stop offset="1" stop-color="#fff"/>
+    </radialGradient>
+    <radialGradient id="glow" cx=".08" cy=".52" r=".55">
+      <stop stop-color="#ffdbd3" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#ffdbd3" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <use href="#blob" fill="url(#base)"/>
+  <use href="#blob" fill="url(#glow)"/>
+  <path d="M15 13l5 2.8-5 2.5 M28 16q2.8-3.6 5.5 0 M20 24q2-2.5 5-1t4.5-.5" fill="none" stroke="#540e29" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
