@@ -24,7 +24,9 @@
     url.searchParams.delete('cozie');
     url.hash = 'device';
     history.replaceState(null, '', url);
-  } else if (!mode && (!location.hash || performance.getEntriesByType('navigation')[0]?.type === 'reload')) {
+  } else if (!mode && new URLSearchParams(location.search).get('open') !== 'pump-log' &&
+      new URLSearchParams(location.search).get('landing') !== 'device') {
+    // Normal launches and reloads start at login, even with a saved tab hash.
     window.startOnboarding = true;
     history.replaceState(null, '', '#v1/nudge');
   }
