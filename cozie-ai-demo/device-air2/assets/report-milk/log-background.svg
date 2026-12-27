@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="402" height="368.244" viewBox="0 0 402 368.244" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Bg Gradient" clip-path="url(#clip0_0_135)">
+<g id="Ellipse 6352" filter="url(#filter0_f_0_135)">
+<ellipse cx="200.08" cy="458.425" rx="184.531" ry="199.67" fill="#FFC0CB"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_135" x="-229.948" y="13.2582" width="860.055" height="890.333" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="122.748" result="effect1_foregroundBlur_0_135"/>
+</filter>
+<clipPath id="clip0_0_135">
+<rect width="402" height="368.244" fill="white"/>
+</clipPath>
+</defs>
+</svg>
